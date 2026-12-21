@@ -5,3 +5,4 @@
 - tools/sfx.py: CUES (t, som, ganho); `python3 sfx.py DUR audio/sfx.wav`.
 - Mix: amix voz + sfx*0.63, AAC 192k, 1080x1920 30fps.
 - Vídeos finais: videos/AAAA-MM-DD-slug.mp4 → URL raw.githubusercontent.com/filipegome-s/videos-virais/main/videos/...
+- Capa: `python3 tools/thumb.py out/final.mp4 SEG "LINHA 1" "LINHA 2" thumbs/AAAA-MM-DD-slug.jpg [cx cy]` → thumbs/ no repo; no Metricool vai como videoThumbnailUrl (raw.githubusercontent.com/.../thumbs/...jpg).
